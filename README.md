@@ -5,7 +5,7 @@
 **Free AI agent skill for 1688 China factory sourcing: 1688 vs Alibaba price benchmarking, landed-cost estimation, quick supplier scoring, and a GO / TEST SMALL / NO-GO margin verdict.**
 
 ```bash
-npx skills add enzymeXcleaner/dropship-sourcing
+npx skills add startoheroproducts/dropship-sourcing
 ```
 
 ## What it does
